@@ -51,7 +51,7 @@ To handle motion, the supervisor samples the obstacle's centre $$\hat c$$ every 
 </div>
 
 <figure class="rs-figure">
-<video class="rs-video" src="{{ '/assets/video/research/' | relative_url }}" poster="{{ '/assets/video/research/rb-recentering-poster.jpg' | relative_url }}" autoplay muted loop playsinline preload="metadata" style="max-width: 540px; display: block; margin: 0 auto;" aria-label="A moving obstacle becomes a fixed obstacle plus a bounded jump: world frame, obstacle frame, and the repulsive barrier value"></video>
+<video class="rs-video" src="{{ '/assets/video/research/repulsive_barriers_square.mp4' | relative_url }}" poster="{{ '/assets/video/research/rb-recentering-poster.jpg' | relative_url }}" autoplay muted loop playsinline preload="metadata" style="max-width: 540px; display: block; margin: 0 auto;" aria-label="A moving obstacle becomes a fixed obstacle plus a bounded jump: world frame, obstacle frame, and the repulsive barrier value"></video>
 <figcaption>Recentering in one picture: in the obstacle's frame the unsafe set never moves, and each measurement shows up as a bounded jump in the vehicle's position. Schematic.</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Three systems from the paper, each with a moving obstacle crossing a reference p
 </div>
 
 <figure class="rs-figure">
-<video class="rs-video" src="{{ '/assets/video/research/repulsive_barriers_square.mp4' | relative_url }}" poster="{{ '/assets/video/research/repulsive_barriers_square.jpg' | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="Dubins vehicle avoiding a moving obstacle"></video>
+<video class="rs-video" src="{{ '/assets/video/research/rb-dubins.mp4' | relative_url }}" poster="{{ '/assets/video/research/rb-dubins-poster.jpg' | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="Dubins vehicle avoiding a moving obstacle"></video>
 <figcaption>Dubins vehicle. The trajectory, the certificate value with its override band, and the turn rate.</figcaption>
 </figure>
 
